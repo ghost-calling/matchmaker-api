@@ -17,8 +17,8 @@ async def homepage():
         <p>Match-making is G00D with SC0RESH33T!!!</p>
 
         <ul>
-            <li><a href="/demo"> Try the live DEM0</a></li>
-            <li><a href="https://example.com"> Visit source on GitHub</a></li>
+            <li><a href="/demo"> Try the live DEMO</a></li>
+            <li><a href="https://github.com/ghost-calling/matchmaker-api"> Visit source on GitHub</a></li>
         </ul>
     </body>
     </html>"""
