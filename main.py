@@ -14,7 +14,7 @@ async def homepage():
     </head>
     <body>
         <h1>Welcome to Match-Maker</h1>
-        <p>Match-making is G00D with SC0RESH33T!!!</p>
+        <p>Real-Time matchmaking service with a live leaderboard</p>
 
         <ul>
             <li><a href="/demo"> Try the live DEMO</a></li>
